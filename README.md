@@ -9,6 +9,7 @@ Mirá y controlá tu PC con Windows desde el navegador del celular. Sin instalar
 
 [![Descargar para Windows](https://img.shields.io/badge/Descargar-Windows%2010%20%2F%2011-8B9BFF?style=for-the-badge&logo=windows&logoColor=0A0B10&labelColor=EDEEF3)](https://github.com/kilorito2/mirra-remote/releases/latest)
 
+[![CI](https://github.com/kilorito2/mirra-remote/actions/workflows/ci.yml/badge.svg)](https://github.com/kilorito2/mirra-remote/actions/workflows/ci.yml)
 ![Versión](https://img.shields.io/github/v/release/kilorito2/mirra-remote?style=flat-square&color=8B9BFF&label=versión)
 ![Plataforma](https://img.shields.io/badge/PC-Windows%2010%20%7C%2011-0A0B10?style=flat-square)
 ![Celular](https://img.shields.io/badge/celular-Chrome%20Android%20%7C%20Safari%20iOS-0A0B10?style=flat-square)
